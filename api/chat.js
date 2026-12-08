@@ -12,7 +12,6 @@ const ALLOWED_MODELS = new Set([
   "deepseek-v4.1-flash",
   "glm-5.3-flash",
   "kimi-k2.8",
-  "glm-5.3-uncensored"
 ]);
 
 // Helper 1: Sanitasi karakter kontrol tak terlihat
