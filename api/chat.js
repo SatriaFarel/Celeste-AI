@@ -173,7 +173,7 @@ export default async function handler(req, res) {
       return res.status(500).json({ error: "Konfigurasi server belum lengkap." });
     }
 
-    const BASE_URL = "https://bandelbanget.xyz/v1/chat/completions";
+    const BASE_URL = "https://api.dattioai.com/v1/chat/completions";
 
     // 8. Ambil Konteks Link / Search (Hanya jalan kalau ada URL atau keyword terkini)
     const webContext = await getSmartWebContext(latestUserText);
